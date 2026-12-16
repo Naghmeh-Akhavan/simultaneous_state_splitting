@@ -1,0 +1,7 @@
+# RLL (1,3), rate 1:2, fewest states
+# states=2  tags per state=2  right-closing delay D=0  tag-decoding window (m,a)=(0, 0)
+# state  tag  output  next_state
+0	0	00	1
+0	1	01	0
+1	0	10	1
+1	1	01	0

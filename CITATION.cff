@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Simultaneous state splitting and decoding-window certification: code and encoder data"
+authors:
+  - family-names: Akhavan
+    given-names: Naghmeh
+    affiliation: "Department of Mathematics, University of Michigan"
+    orcid: "https://orcid.org/0000-0002-9474-4486"
+license: MIT
+repository-code: "https://github.com/Naghmeh-Akhavan/simultaneous_state_splitting"
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Akhavan
+      given-names: Naghmeh
+      affiliation: "Department of Mathematics, University of Michigan"
+      orcid: "https://orcid.org/0000-0002-9474-4486"
+  title: "Simultaneous state splitting and decoding-window certification for constrained coding, with applications to DNA data storage"
+  notes: "Manuscript"
+  year: 2026
